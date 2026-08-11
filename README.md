@@ -1,2 +1,2 @@
-# Python-activity-
+# Python-activities-
 All python activities 
